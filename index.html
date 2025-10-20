@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李宗育 | 個人首頁</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Noto Sans TC', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 1.2s ease;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 25px;
+      color: #cfd8dc;
+    }
+
+    .links a {
+      display: block;
+      margin: 12px 0;
+      padding: 12px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .links a:hover {
+      background: rgba(255, 255, 255, 0.4);
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 0.8rem;
+      color: #90a4ae;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.5rem; }
+      p { font-size: 0.9rem; }
+      .links a { font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>李宗育</h1>
+    <p>高三學生｜軍事武器愛好者</p>
+
+    <div class="links">
+      <a href="https://github.com/" target="_blank">💻 GitHub</a>
+      <a href="mailto:example@email.com">✉️ Email</a>
+      <a href="https://linkedin.com/" target="_blank">🔗 LinkedIn</a>
+      <a href="https://www.instagram.com/" target="_blank">📸 Instagram</a>
+    </div>
+
+    <footer>© 2025 李宗育</footer>
+  </div>
+
+  <script>
+    // 小動畫：進場時每個連結依序淡入
+    const links = document.querySelectorAll('.links a');
+    links.forEach((link, index) => {
+      link.style.opacity = 0;
+      setTimeout(() => {
+        link.style.transition = 'opacity 0.6s ease';
+        link.style.opacity = 1;
+      }, 300 * index);
+    });
+  </script>
+</body>
+</html>
